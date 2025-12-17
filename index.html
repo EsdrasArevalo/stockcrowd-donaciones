@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Donar</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body style="margin:0; padding:0;">
+
+  <!-- Iframe para invocar el pago -->
+  <iframe 
+    id="scIframe"
+    title="Formulario de pago"
+    scrolling="no"
+    src="https://www.stockcrowd.com/payment-d02e9d05-8c0f-4825-b8cd-6ad3e0385b73?style=peer"
+    allow="payment *"
+    style="border:0; width:100%; height:750px;">
+  </iframe>
+
+  <!-- Script de integración StockCrowd -->
+  <script 
+    id="integrationJs"
+    type="text/javascript"
+    src="https://www.stockcrowd.com/resources/js/templates/payment/dp/integracion-embeded.js">
+  </script>
+
+</body>
+</html>
